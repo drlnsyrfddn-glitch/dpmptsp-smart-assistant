@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DPMPTSP Smart Assistant - Morowali</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-[#f0f4f9] h-screen flex overflow-hidden">
+
+    <aside class="hidden md:flex w-64 bg-[#f8fafd] flex-col p-4 border-r border-slate-200">
+        <div class="flex items-center gap-3 mb-8 px-2">
+            <img src="morowali.png" alt="Logo MPP" class="h-10 w-auto object-contain">
+            <div class="flex flex-col">
+                <span class="font-bold text-slate-700 text-[11px] leading-tight text-nowrap">DPMPTSP</span>
+                <span class="text-[9px] text-slate-500 font-medium leading-tight">Kab. Morowali</span>
+            </div>
+        </div>
+        
+        <button onclick="window.location.reload()" class="flex items-center gap-3 bg-[#e6eaf1] hover:bg-[#dce1e9] text-slate-600 py-3 px-4 rounded-full text-sm font-medium transition-all mb-6">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" /></svg>
+            Konsultasi Baru
+        </button>
+
+        
+    </aside>
+
+    <main class="flex-1 flex flex-col relative bg-white md:rounded-l-[30px] shadow-2xl overflow-hidden">
+        <header class="p-4 flex justify-between items-center bg-white/80 backdrop-blur-md sticky top-0 z-10">
+            <h1 class="text-lg font-medium text-slate-800">DPMPTSP <span class="text-blue-700 font-bold">Smart Assistant</span></h1>
+            
+        </header>
+
+        <div id="chat-messages" class="flex-1 overflow-y-auto p-6 md:p-12 space-y-8 hide-scrollbar">
+            <div id="empty-state" class="h-full flex flex-col items-center justify-center text-center">
+                <img src="dpmptsp.png" alt="Logo MPP" class="h-20 w-auto object-contain">
+                <h2 class="text-3xl md:text-4xl font-semibold bg-gradient-to-r from-blue-700 via-purple-600 to-red-500 bg-clip-text text-transparent mb-4">
+                    Halo, Sahabat DPMPTSP. Ada yang bisa saya bantu?
+                </h2>
+                <p class="text-slate-400 text-sm max-w-md">Tanyakan informasi investasi, potensi daerah, dan panduan perizinan di Kabupaten Morowali.</p>
+            </div>
+        </div>
+
+        <div class="p-4 md:p-8 bg-white">
+            <div class="max-w-3xl mx-auto">
+                <form id="chat-form" class="relative">
+                    <input type="text" id="chat-input" 
+                        class="w-full bg-[#f0f4f9] hover:bg-[#e9eef6] focus:bg-white border-none rounded-full px-6 py-4 pr-14 text-sm focus:ring-2 focus:ring-blue-100 transition-all shadow-sm outline-none"
+                        placeholder="Tulis pertanyaan Anda di sini..." required>
+                    <button type="submit" class="absolute right-3 top-1/2 -translate-y-1/2 p-2 text-blue-700 hover:bg-blue-50 rounded-full transition-all">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" /></svg>
+                    </button>
+                </form>
+                <p class="text-[10px] text-center text-slate-400 mt-3">Sistem AI dapat memberikan informasi yang tidak akurat. Mohon verifikasi kembali.</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
